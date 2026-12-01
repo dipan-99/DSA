@@ -3,7 +3,7 @@ package Binary_Search_Tree.LeetCode;
 import Trees.Basics.TreeNode;
 
 public class LC701_Insert_into_a_Binary_Search_Tree {
-    
+
     // Recursive --- TC = O(), SC = O()
     public TreeNode insertIntoBSTSOL1(TreeNode root, int val) {
         TreeNode temp = root;
@@ -21,13 +21,11 @@ public class LC701_Insert_into_a_Binary_Search_Tree {
         return root;
     }
 
-    // Iterative --- TC = O(), SC = O()
+    // Iterative --- TC = O(H), SC = O(1)
     public TreeNode insertIntoBSTSOL2(TreeNode root, int val) {
         TreeNode newNode = new TreeNode(val);
 
-        if (root == null) {
-            return newNode;
-        }
+        if (root == null) return newNode;
 
         TreeNode temp = root;
 
