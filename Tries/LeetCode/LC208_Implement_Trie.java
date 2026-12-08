@@ -9,7 +9,7 @@ public class LC208_Implement_Trie {
         root = new TrieNode();
     }
 
-    // Insert
+    // Insert - TC = O(length of the word)
     public void insert(String word) {
         TrieNode curr = root;
 
@@ -26,7 +26,7 @@ public class LC208_Implement_Trie {
         curr.isEnd = true;
     }
 
-    // Search
+    // Search - TC = O(length of the word)
     public boolean search(String word) {
         TrieNode curr = root;
 
